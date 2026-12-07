@@ -1,6 +1,14 @@
 ---
-title: Welcome to Quartz
+title: Облачные технологии
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+# Облачные технологии
+
+Моя база знаний и конспекты по информационным технологиям.
+
+## Разделы
+
+- [[Облака]]
+- [[Когнитивные сервисы]]
+- [[Принципы машинного обучения]]
+- [[Термины 1 часть]]
